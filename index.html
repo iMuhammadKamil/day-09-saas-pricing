@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Pricing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="/" class="brand">SaaS<span class="brand-primary">Co</span></a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1>Simple, Transparent Pricing</h1>
+                <p>Choose the plan that fits your team. Scale up or down anytime.</p>
+
+                <div class="pricing-toggle" role="group" aria-labelledby="toggle-label">
+                    <span id="toggle-label" class="visually-hidden">Select billing period</span>
+                    <button type="button" class="toggle-button active" data-period="monthly" aria-pressed="true">
+                        Monthly
+                    </button>
+                    <button type="button" class="toggle-button" data-period="yearly" aria-pressed="false">
+                        Yearly <em>(Save 20%)</em>
+                    </button>
+                </div>
+                <p class="demo-notice"><em>Demo pricing only. No real billing is processed.</em></p>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing" aria-labelledby="pricing-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="pricing-heading">Pricing Plans</h2>
+                </div>
+
+                <div class="pricing-cards">
+
+                    <article class="pricing-card" aria-labelledby="starter-heading">
+                        <header>
+                            <h3 id="starter-heading">Starter</h3>
+                            <p class="plan-description">For small teams getting started</p>
+                        </header>
+                        <div class="price" data-monthly="9" data-yearly="90">
+                            <span class="currency">$</span>
+                            <span class="amount">9</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <ul class="limits">
+                            <li>3 projects</li>
+                            <li>5 GB storage</li>
+                            <li>2 team members</li>
+                        </ul>
+                        <ul class="features">
+                            <li>Basic analytics</li>
+                            <li>Email support</li>
+                            <li>API access</li>
+                        </ul>
+                        <button type="button" class="cta-button">Get started with Starter</button>
+                    </article>
+
+                    <article class="pricing-card recommended" aria-labelledby="pro-heading">
+                        <span class="badge" aria-label="Recommended plan">Recommended</span>
+                        <header>
+                            <h3 id="pro-heading">Pro</h3>
+                            <p class="plan-description">For growing teams that need more</p>
+                        </header>
+                        <div class="price" data-monthly="19" data-yearly="190">
+                            <span class="currency">$</span>
+                            <span class="amount">19</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <ul class="limits">
+                            <li>15 projects</li>
+                            <li>50 GB storage</li>
+                            <li>10 team members</li>
+                        </ul>
+                        <ul class="features">
+                            <li>Advanced analytics</li>
+                            <li>Priority support</li>
+                            <li>API access</li>
+                        </ul>
+                        <button type="button" class="cta-button">Get started with Pro</button>
+                    </article>
+
+                    <article class="pricing-card" aria-labelledby="enterprise-heading">
+                        <header>
+                            <h3 id="enterprise-heading">Enterprise</h3>
+                            <p class="plan-description">For large organizations with custom needs</p>
+                        </header>
+                        <div class="price" data-monthly="custom" data-yearly="custom">
+                            <span class="amount">Custom</span>
+                        </div>
+                        <ul class="limits">
+                            <li>Unlimited projects</li>
+                            <li>500 GB storage</li>
+                            <li>Unlimited team members</li>
+                        </ul>
+                        <ul class="features">
+                            <li>Custom analytics</li>
+                            <li>24/7 dedicated support</li>
+                            <li>API access</li>
+                        </ul>
+                        <a href="mailto:sales@saasco.example.com" class="cta-button">Contact sales</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="limits" class="limits-explanation" aria-labelledby="limits-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="limits-heading">Understanding Usage Limits</h2>
+                </div>
+
+                <article class="limit-item">
+                    <h3>Projects</h3>
+                    <p>Each project represents a separate workspace for your team. Create dedicated spaces for different clients, products, or initiatives.</p>
+                </article>
+
+                <article class="limit-item">
+                    <h3>Storage</h3>
+                    <p>Storage covers all files uploaded to your projects including documents, images, and assets. Upgrade your plan for more space.</p>
+                </article>
+
+                <article class="limit-item">
+                    <h3>Team Members</h3>
+                    <p>Team members are the people who can access and collaborate within your projects. Add more seats as your team grows.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="features" class="comparison" aria-labelledby="comparison-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="comparison-heading">Feature Comparison</h2>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <caption>Compare features across all pricing plans</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Feature</th>
+                                <th scope="col">Starter</th>
+                                <th scope="col">Pro</th>
+                                <th scope="col">Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Projects</th>
+                                <td>3</td>
+                                <td>20</td>
+                                <td>Unlimited</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Storage</th>
+                                <td>5 GB</td>
+                                <td>100 GB</td>
+                                <td>Custom</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Team Members</th>
+                                <td>1</td>
+                                <td>10</td>
+                                <td>Unlimited</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Analytics</th>
+                                <td>Basic</td>
+                                <td>Advanced</td>
+                                <td>Advanced</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Support</th>
+                                <td>Basic</td>
+                                <td>Priority</td>
+                                <td>Dedicated</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq" aria-labelledby="faq-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="faq-heading">Frequently Asked Questions</h2>
+                </div>
+
+                <details class="faq-item">
+                    <summary>Can I change my plan later?</summary>
+                    <p>Yes, you can upgrade or downgrade your plan at any time. Changes take effect at the start of your next billing cycle.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is yearly billing available?</summary>
+                    <p>Yes. When you choose yearly billing, you pay upfront for 12 months and receive a 20% discount compared to monthly billing.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What happens when I reach my usage limit?</summary>
+                    <p>You'll be prompted to upgrade your plan before creating additional projects or adding more team members. Your existing data remains safe.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can I cancel my plan?</summary>
+                    <p>Yes, you can cancel at any time. Your plan will remain active until the end of your current billing period.</p>
+                </details>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-cta" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading">Need a Custom Solution?</h2>
+                <p>Our enterprise team can help you find the right plan for your organization. Get in touch to discuss your needs.</p>
+                <a href="mailto:sales@saasco.example.com" class="cta-button">Contact Sales</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 SaaSCo. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
